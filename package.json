@@ -14,7 +14,7 @@
   "devDependencies": {
     "@vue/cli-plugin-babel": "^5.0.9",
     "@vue/cli-service": "^5.0.9",
-    "cypress": "^16.4.0"
+    "cypress": "^16.5.0"
   },
   "browserslist": [
     "> 1%",
